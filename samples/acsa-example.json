@@ -1,0 +1,117 @@
+{
+  "identificacion": {
+    "version": 3,
+    "ambiente": "01",
+    "tipoDte": "03",
+    "numeroControl": "DTE-03-M001P001-000000000057901",
+    "codigoGeneracion": "6AC5A441-849D-4BBF-81A4-8DC95841C41C",
+    "tipoModelo": 1,
+    "tipoOperacion": 1,
+    "tipoContingencia": null,
+    "motivoContin": null,
+    "fecEmi": "2025-07-07",
+    "horEmi": "09:52:32",
+    "tipoMoneda": "USD"
+  },
+  "emisor": {
+    "nit": "06142803730056",
+    "nrc": "5002",
+    "nombre": "ASEGURADORA AGRICOLA COMERCIAL",
+    "codActividad": "65199",
+    "descActividad": "SEGUROS GENERALES DE TODO TIPO",
+    "nombreComercial": "ACSA.",
+    "tipoEstablecimiento": "01",
+    "direccion": {
+      "departamento": "06",
+      "municipio": "23",
+      "complemento": "Alameda Franklin Delano Roosevelt 3104, San Salvador"
+    },
+    "telefono": "22618200",
+    "correo": "facturacionSS@acsa.com.sv",
+    "codEstableMH": "M001",
+    "codEstable": null,
+    "codPuntoVentaMH": "P001",
+    "codPuntoVenta": null
+  },
+  "receptor": {
+    "nit": "06142307051029",
+    "nrc": "1668987",
+    "nombre": "REGAL PRODUCTS INTERNATIONAL INC EL SALVADOR, S.A. DE C.V. | REGAL PRODUCTS INTERNATIONAL INC EL SALVADOR, S.A. DE C.V.",
+    "codActividad": "70200",
+    "descActividad": "ACTIVIDADES DE CONSULTORIA  EN GESTION EMPRESARIAL",
+    "nombreComercial": "REGAL PRODUCTS INTERNATIONAL INC EL SALVADOR, S.A. DE C.V.",
+    "direccion": {
+      "departamento": "06",
+      "municipio": "23",
+      "complemento": "93 AVENIDA NORTE #630. COLONIA ESCALON,SAN SALVADOR"
+    },
+    "telefono": null,
+    "correo": "saenz@inglescorporativo.net"
+  },
+  "documentoRelacionado": null,
+  "ventaTercero": null,
+  "cuerpoDocumento": [
+    {
+      "numItem": 1,
+      "tipoItem": 2,
+      "numeroDocumento": null,
+      "codigo": null,
+      "codTributo": null,
+      "descripcion": "A-86951 ||6420854 ||1/12 RE ||25/Jul/2025 ||$1168.95 ||0.0",
+      "cantidad": 1.0,
+      "uniMedida": 99,
+      "precioUni": 86.23,
+      "montoDescu": 0.0,
+      "ventaNoSuj": 0.0,
+      "ventaExenta": 0.0,
+      "ventaGravada": 86.23,
+      "tributos": [
+        "20"
+      ],
+      "psv": 0.0,
+      "noGravado": 0.0
+    }
+  ],
+  "resumen": {
+    "totalNoSuj": 0.0,
+    "totalExenta": 0.0,
+    "totalGravada": 86.23,
+    "subTotalVentas": 86.23,
+    "descuNoSuj": 0.0,
+    "descuExenta": 0.0,
+    "descuGravada": 0.0,
+    "porcentajeDescuento": 0.0,
+    "totalDescu": 0.0,
+    "tributos": [
+      {
+        "codigo": "20",
+        "descripcion": "Impuesto al Valor Agregado 13%",
+        "valor": 11.21
+      }
+    ],
+    "subTotal": 86.23,
+    "ivaPerci1": 0.0,
+    "ivaRete1": 0.0,
+    "reteRenta": 0.0,
+    "montoTotalOperacion": 97.44,
+    "totalNoGravado": 0.0,
+    "totalPagar": 97.44,
+    "totalLetras": "NOVENTA Y SIETE 44/100 DOLARES",
+    "saldoFavor": 0.0,
+    "condicionOperacion": 1,
+    "pagos": null,
+    "numPagoElectronico": null
+  },
+  "otrosDocumentos": null,
+  "extension": {
+    "nombEntrega": null,
+    "docuEntrega": null,
+    "nombRecibe": null,
+    "docuRecibe": null,
+    "observaciones": null,
+    "placaVehiculo": null
+  },
+  "apendice": null,
+  "firmaElectronica": "eyJhbGciOiJSUzUxMiJ9.ew0KICAiaWRlbnRpZmljYWNpb24iIDogew0KICAgICJ2ZXJzaW9uIiA6IDMsDQogICAgImFtYmllbnRlIiA6ICIwMSIsDQogICAgInRpcG9EdGUiIDogIjAzIiwNCiAgICAibnVtZXJvQ29udHJvbCIgOiAiRFRFLTAzLU0wMDFQMDAxLTAwMDAwMDAwMDA1NzkwMSIsDQogICAgImNvZGlnb0dlbmVyYWNpb24iIDogIjZBQzVBNDQxLTg0OUQtNEJCRi04MUE0LThEQzk1ODQxQzQxQyIsDQogICAgInRpcG9Nb2RlbG8iIDogMSwNCiAgICAidGlwb09wZXJhY2lvbiIgOiAxLA0KICAgICJ0aXBvQ29udGluZ2VuY2lhIiA6IG51bGwsDQogICAgIm1vdGl2b0NvbnRpbiIgOiBudWxsLA0KICAgICJmZWNFbWkiIDogIjIwMjUtMDctMDciLA0KICAgICJob3JFbWkiIDogIjA5OjUyOjMyIiwNCiAgICAidGlwb01vbmVkYSIgOiAiVVNEIg0KICB9LA0KICAiZG9jdW1lbnRvUmVsYWNpb25hZG8iIDogbnVsbCwNCiAgImVtaXNvciIgOiB7DQogICAgIm5pdCIgOiAiMDYxNDI4MDM3MzAwNTYiLA0KICAgICJucmMiIDogIjUwMDIiLA0KICAgICJub21icmUiIDogIkFTRUdVUkFET1JBIEFHUklDT0xBIENPTUVSQ0lBTCIsDQogICAgImNvZEFjdGl2aWRhZCIgOiAiNjUxOTkiLA0KICAgICJkZXNjQWN0aXZpZGFkIiA6ICJTRUdVUk9TIEdFTkVSQUxFUyBERSBUT0RPIFRJUE8iLA0KICAgICJub21icmVDb21lcmNpYWwiIDogIkFDU0EuIiwNCiAgICAidGlwb0VzdGFibGVjaW1pZW50byIgOiAiMDEiLA0KICAgICJkaXJlY2Npb24iIDogew0KICAgICAgImRlcGFydGFtZW50byIgOiAiMDYiLA0KICAgICAgIm11bmljaXBpbyIgOiAiMjMiLA0KICAgICAgImNvbXBsZW1lbnRvIiA6ICJBbGFtZWRhIEZyYW5rbGluIERlbGFubyBSb29zZXZlbHQgMzEwNCwgU2FuIFNhbHZhZG9yIg0KICAgIH0sDQogICAgInRlbGVmb25vIiA6ICIyMjYxODIwMCIsDQogICAgImNvcnJlbyIgOiAiZmFjdHVyYWNpb25TU0BhY3NhLmNvbS5zdiIsDQogICAgImNvZEVzdGFibGVNSCIgOiAiTTAwMSIsDQogICAgImNvZEVzdGFibGUiIDogbnVsbCwNCiAgICAiY29kUHVudG9WZW50YU1IIiA6ICJQMDAxIiwNCiAgICAiY29kUHVudG9WZW50YSIgOiBudWxsDQogIH0sDQogICJyZWNlcHRvciIgOiB7DQogICAgIm5pdCIgOiAiMDYxNDIzMDcwNTEwMjkiLA0KICAgICJucmMiIDogIjE2Njg5ODciLA0KICAgICJub21icmUiIDogIlJFR0FMIFBST0RVQ1RTIElOVEVSTkFUSU9OQUwgSU5DIEVMIFNBTFZBRE9SLCBTLkEuIERFIEMuVi4gfCBSRUdBTCBQUk9EVUNUUyBJTlRFUk5BVElPTkFMIElOQyBFTCBTQUxWQURPUiwgUy5BLiBERSBDLlYuIiwNCiAgICAiY29kQWN0aXZpZGFkIiA6ICI3MDIwMCIsDQogICAgImRlc2NBY3RpdmlkYWQiIDogIkFDVElWSURBREVTIERFIENPTlNVTFRPUklBICBFTiBHRVNUSU9OIEVNUFJFU0FSSUFMIiwNCiAgICAibm9tYnJlQ29tZXJjaWFsIiA6ICJSRUdBTCBQUk9EVUNUUyBJTlRFUk5BVElPTkFMIElOQyBFTCBTQUxWQURPUiwgUy5BLiBERSBDLlYuIiwNCiAgICAiZGlyZWNjaW9uIiA6IHsNCiAgICAgICJkZXBhcnRhbWVudG8iIDogIjA2IiwNCiAgICAgICJtdW5pY2lwaW8iIDogIjIzIiwNCiAgICAgICJjb21wbGVtZW50byIgOiAiOTMgQVZFTklEQSBOT1JURSAjNjMwLiBDT0xPTklBIEVTQ0FMT04sU0FOIFNBTFZBRE9SIg0KICAgIH0sDQogICAgInRlbGVmb25vIiA6IG51bGwsDQogICAgImNvcnJlbyIgOiAic2FlbnpAaW5nbGVzY29ycG9yYXRpdm8ubmV0Ig0KICB9LA0KICAib3Ryb3NEb2N1bWVudG9zIiA6IG51bGwsDQogICJ2ZW50YVRlcmNlcm8iIDogbnVsbCwNCiAgImN1ZXJwb0RvY3VtZW50byIgOiBbIHsNCiAgICAibnVtSXRlbSIgOiAxLA0KICAgICJ0aXBvSXRlbSIgOiAyLA0KICAgICJudW1lcm9Eb2N1bWVudG8iIDogbnVsbCwNCiAgICAiY29kaWdvIiA6IG51bGwsDQogICAgImNvZFRyaWJ1dG8iIDogbnVsbCwNCiAgICAiZGVzY3JpcGNpb24iIDogIkEtODY5NTEgfHw2NDIwODU0IHx8MS8xMiBSRSB8fDI1L0p1bC8yMDI1IHx8JDExNjguOTUgfHwwLjAiLA0KICAgICJjYW50aWRhZCIgOiAxLjAsDQogICAgInVuaU1lZGlkYSIgOiA5OSwNCiAgICAicHJlY2lvVW5pIiA6IDg2LjIzLA0KICAgICJtb250b0Rlc2N1IiA6IDAuMCwNCiAgICAidmVudGFOb1N1aiIgOiAwLjAsDQogICAgInZlbnRhRXhlbnRhIiA6IDAuMCwNCiAgICAidmVudGFHcmF2YWRhIiA6IDg2LjIzLA0KICAgICJ0cmlidXRvcyIgOiBbICIyMCIgXSwNCiAgICAicHN2IiA6IDAuMCwNCiAgICAibm9HcmF2YWRvIiA6IDAuMA0KICB9IF0sDQogICJyZXN1bWVuIiA6IHsNCiAgICAidG90YWxOb1N1aiIgOiAwLjAsDQogICAgInRvdGFsRXhlbnRhIiA6IDAuMCwNCiAgICAidG90YWxHcmF2YWRhIiA6IDg2LjIzLA0KICAgICJzdWJUb3RhbFZlbnRhcyIgOiA4Ni4yMywNCiAgICAiZGVzY3VOb1N1aiIgOiAwLjAsDQogICAgImRlc2N1RXhlbnRhIiA6IDAuMCwNCiAgICAiZGVzY3VHcmF2YWRhIiA6IDAuMCwNCiAgICAicG9yY2VudGFqZURlc2N1ZW50byIgOiAwLjAsDQogICAgInRvdGFsRGVzY3UiIDogMC4wLA0KICAgICJ0cmlidXRvcyIgOiBbIHsNCiAgICAgICJjb2RpZ28iIDogIjIwIiwNCiAgICAgICJkZXNjcmlwY2lvbiIgOiAiSW1wdWVzdG8gYWwgVmFsb3IgQWdyZWdhZG8gMTMlIiwNCiAgICAgICJ2YWxvciIgOiAxMS4yMQ0KICAgIH0gXSwNCiAgICAic3ViVG90YWwiIDogODYuMjMsDQogICAgIml2YVBlcmNpMSIgOiAwLjAsDQogICAgIml2YVJldGUxIiA6IDAuMCwNCiAgICAicmV0ZVJlbnRhIiA6IDAuMCwNCiAgICAibW9udG9Ub3RhbE9wZXJhY2lvbiIgOiA5Ny40NCwNCiAgICAidG90YWxOb0dyYXZhZG8iIDogMC4wLA0KICAgICJ0b3RhbFBhZ2FyIiA6IDk3LjQ0LA0KICAgICJ0b3RhbExldHJhcyIgOiAiTk9WRU5UQSBZIFNJRVRFIDQ0LzEwMCBET0xBUkVTIiwNCiAgICAic2FsZG9GYXZvciIgOiAwLjAsDQogICAgImNvbmRpY2lvbk9wZXJhY2lvbiIgOiAxLA0KICAgICJwYWdvcyIgOiBudWxsLA0KICAgICJudW1QYWdvRWxlY3Ryb25pY28iIDogbnVsbA0KICB9LA0KICAiZXh0ZW5zaW9uIiA6IHsNCiAgICAibm9tYkVudHJlZ2EiIDogbnVsbCwNCiAgICAiZG9jdUVudHJlZ2EiIDogbnVsbCwNCiAgICAibm9tYlJlY2liZSIgOiBudWxsLA0KICAgICJkb2N1UmVjaWJlIiA6IG51bGwsDQogICAgIm9ic2VydmFjaW9uZXMiIDogbnVsbCwNCiAgICAicGxhY2FWZWhpY3VsbyIgOiBudWxsDQogIH0sDQogICJhcGVuZGljZSIgOiBudWxsDQp9.BxX9wJyMKZXDWlkc941prnjkX0BTKwWsZbAl3F0H7KcM90sZiQd3oNX1bCRolljpvJnSRS_mWW2pWRKi5g9WdN2vL1ClFAsAsyYKxMWgFb_ybhWQ9kNPCrvfAG9t2EqIo_hHMWoswtyhAv7BXM7Ll1iG6YAKUbEzDmmookBLgSN7VAgnOcUAHPluR3F3qiMC_g4ikPtIZHixSM3Bglr65i0DRZVKoXH7LHR2DY-WyvTYsM_ZPUNsRzZenxm5BKz6Efxf1kCWa8VJKGE-lM8p8Vglvm386IZMAQUqOoSQ7j_OYY00O2IoyKzWEFbp0CjvRp-q995ryPxg9PcgIS7dDA",
+  "selloRecibido": "2025D1A7AE26B06C4BF5A60399CE469E7B4BMNFE"
+}
